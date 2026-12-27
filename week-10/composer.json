@@ -1,6 +1,13 @@
 {
     "require": {
         "symfony/mailer": "*",
-        "doctrine/dbal": "^4.6"
+        "doctrine/dbal": "^4.6",
+        "doctrine/orm": "*",
+        "symfony/cache": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\Entity\\": "entity/"
+        }
     }
 }
