@@ -1,0 +1,10 @@
+services:
+  mailhog:
+    image: mailhog/mailhog
+    container_name: symphony-mailer-mailhog
+    restart: always
+    logging:
+      driver: "none"
+    ports:
+      - "8025:8025"
+      - "1025:1025"
